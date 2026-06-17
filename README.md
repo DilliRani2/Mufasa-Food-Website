@@ -6,6 +6,9 @@ This project is a clean and modern restaurant website built with React, TypeScri
 The website is designed to help people explore the brand, view the menu, learn more about the business, read customer feedback, and contact the team easily. I focused on making the layout simple, professional, and suitable for both desktop and mobile users.
 
 ## What This Project Includes
+
+  https://mufasa-food-website.vercel.app/
+  
 - A strong homepage that highlights the food brand and encourages action
 - Separate pages for menu, about, reviews, and contact
 - A responsive design that works well on different screen sizes
