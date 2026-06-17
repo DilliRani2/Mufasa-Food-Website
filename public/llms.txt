@@ -1,0 +1,11 @@
+# Mufasa Food
+
+> Fresh dining experiences with thoughtful service, comfortable surroundings, and a menu designed for everyday enjoyment.
+
+## Pages
+
+- [Home](/): Overview of the menu, guest favorites, and contact details.
+- [Menu](/menu): Fresh dishes, classics, and seasonal specials.
+- [About](/about): Our values, approach, and commitment to quality.
+- [Reviews](/reviews): Guest feedback and ratings.
+- [Contact](/contact): Email, phone, hours, and location details.

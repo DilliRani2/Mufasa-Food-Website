@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700;800&display=swap');
+
+@layer base {
+  :root {
+    --background: 30 60% 98%;
+    --foreground: 20 30% 15%;
+
+    --card: 30 50% 96%;
+    --card-foreground: 20 30% 15%;
+
+    --popover: 30 60% 98%;
+    --popover-foreground: 20 30% 15%;
+
+    --primary: 22 80% 53%;
+    --primary-foreground: 0 0% 100%;
+
+    --secondary: 30 40% 92%;
+    --secondary-foreground: 20 30% 20%;
+
+    --muted: 30 30% 94%;
+    --muted-foreground: 20 10% 45%;
+
+    --accent: 38 90% 55%;
+    --accent-foreground: 20 30% 15%;
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 30 25% 88%;
+    --input: 30 25% 88%;
+    --ring: 22 80% 53%;
+
+    --radius: 0.75rem;
+
+    --warm-brown: 20 40% 20%;
+    --warm-cream: 35 60% 95%;
+    --warm-gold: 38 90% 55%;
+    --warm-orange-light: 22 80% 95%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans;
+  }
+
+  h1, h2, h3 {
+    font-family: 'Playfair Display', serif;
+  }
+}
+
+@layer utilities {
+  .text-gradient-warm {
+    @apply bg-clip-text text-transparent;
+    background-image: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--accent)));
+  }
+
+  .bg-gradient-warm {
+    background: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--warm-gold)));
+  }
+
+  .bg-gradient-hero {
+    background: linear-gradient(180deg, hsl(var(--warm-cream)) 0%, hsl(var(--background)) 100%);
+  }
+}
